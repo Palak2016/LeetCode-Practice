@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0001-two-sum/) | Easy |
 | [0053-maximum-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Palak2016/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0134-gas-station](https://github.com/Palak2016/LeetCode-Practice/tree/main/0134-gas-station/) | Medium |
 | [0189-rotate-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Palak2016/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/Palak2016/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
@@ -49,6 +50,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0134-gas-station](https://github.com/Palak2016/LeetCode-Practice/tree/main/0134-gas-station/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Palak2016/LeetCode-Practice/tree/main/0881-boats-to-save-people/) | Medium |
 ## Timsort
 | Problem Name | Difficulty |
