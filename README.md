@@ -30,6 +30,7 @@
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/Palak2016/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
+| [0344-reverse-string](https://github.com/Palak2016/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Palak2016/LeetCode-Practice/tree/main/0881-boats-to-save-people/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -74,6 +75,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Palak2016/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
+| [0344-reverse-string](https://github.com/Palak2016/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
