@@ -36,6 +36,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0189-rotate-array/) | Medium |
+| [0415-add-strings](https://github.com/Palak2016/LeetCode-Practice/tree/main/0415-add-strings/) | Easy |
 | [1037-valid-boomerang](https://github.com/Palak2016/LeetCode-Practice/tree/main/1037-valid-boomerang/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -76,8 +77,13 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Palak2016/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0344-reverse-string](https://github.com/Palak2016/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
+| [0415-add-strings](https://github.com/Palak2016/LeetCode-Practice/tree/main/0415-add-strings/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Palak2016/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0415-add-strings](https://github.com/Palak2016/LeetCode-Practice/tree/main/0415-add-strings/) | Easy |
 <!---LeetCode Topics End-->
