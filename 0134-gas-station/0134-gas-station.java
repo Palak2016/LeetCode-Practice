@@ -9,12 +9,11 @@ class Solution {
             totalcost+=cost[i];
             tank+=(gas[i]-cost[i]);
             if(tank<0){
-                start=i+1;
                 tank=0;
+                start=i+1;
             }
-            
         }
         if(totalgas<totalcost) return -1;
-        return start;
+        return tank;
     }
 }
