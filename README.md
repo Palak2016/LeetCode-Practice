@@ -26,6 +26,7 @@
 | [0001-two-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0001-two-sum/) | Easy |
 | [0049-group-anagrams](https://github.com/Palak2016/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/Palak2016/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
+| [0981-time-based-key-value-store](https://github.com/Palak2016/LeetCode-Practice/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,6 +80,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Palak2016/LeetCode-Practice/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0033-search-in-rotated-sorted-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/Palak2016/LeetCode-Practice/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -96,6 +98,7 @@
 | [0049-group-anagrams](https://github.com/Palak2016/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0344-reverse-string](https://github.com/Palak2016/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
 | [0415-add-strings](https://github.com/Palak2016/LeetCode-Practice/tree/main/0415-add-strings/) | Easy |
+| [0981-time-based-key-value-store](https://github.com/Palak2016/LeetCode-Practice/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,4 +125,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/Palak2016/LeetCode-Practice/tree/main/0155-min-stack/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/Palak2016/LeetCode-Practice/tree/main/0981-time-based-key-value-store/) | Medium |
 <!---LeetCode Topics End-->
