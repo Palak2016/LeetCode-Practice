@@ -11,6 +11,7 @@
 | [0049-group-anagrams](https://github.com/Palak2016/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Palak2016/LeetCode-Practice/tree/main/0055-jump-game/) | Medium |
+| [0084-largest-rectangle-in-histogram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Palak2016/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0134-gas-station](https://github.com/Palak2016/LeetCode-Practice/tree/main/0134-gas-station/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Palak2016/LeetCode-Practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -115,6 +116,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Palak2016/LeetCode-Practice/tree/main/0020-valid-parentheses/) | Easy |
+| [0084-largest-rectangle-in-histogram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Palak2016/LeetCode-Practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/Palak2016/LeetCode-Practice/tree/main/0155-min-stack/) | Medium |
 ## Bracket Sequences
@@ -126,4 +128,12 @@
 | ------- | ------- |
 | [0155-min-stack](https://github.com/Palak2016/LeetCode-Practice/tree/main/0155-min-stack/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/Palak2016/LeetCode-Practice/tree/main/0981-time-based-key-value-store/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 <!---LeetCode Topics End-->
