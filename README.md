@@ -20,6 +20,7 @@
 | [0217-contains-duplicate](https://github.com/Palak2016/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/Palak2016/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Palak2016/LeetCode-Practice/tree/main/0881-boats-to-save-people/) | Medium |
+| [0994-rotting-oranges](https://github.com/Palak2016/LeetCode-Practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1037-valid-boomerang](https://github.com/Palak2016/LeetCode-Practice/tree/main/1037-valid-boomerang/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -144,8 +145,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Palak2016/LeetCode-Practice/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0994-rotting-oranges](https://github.com/Palak2016/LeetCode-Practice/tree/main/0994-rotting-oranges/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Palak2016/LeetCode-Practice/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0994-rotting-oranges](https://github.com/Palak2016/LeetCode-Practice/tree/main/0994-rotting-oranges/) | Medium |
 <!---LeetCode Topics End-->
