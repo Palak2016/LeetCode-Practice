@@ -27,12 +27,14 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Palak2016/LeetCode-Practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0053-maximum-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Palak2016/LeetCode-Practice/tree/main/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Palak2016/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Palak2016/LeetCode-Practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0189-rotate-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/Palak2016/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Palak2016/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
@@ -83,6 +85,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Palak2016/LeetCode-Practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Palak2016/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0049-group-anagrams](https://github.com/Palak2016/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0344-reverse-string](https://github.com/Palak2016/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
@@ -95,4 +98,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0415-add-strings](https://github.com/Palak2016/LeetCode-Practice/tree/main/0415-add-strings/) | Easy |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Palak2016/LeetCode-Practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
