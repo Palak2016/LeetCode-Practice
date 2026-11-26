@@ -18,6 +18,7 @@
 | [0189-rotate-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0189-rotate-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/Palak2016/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/Palak2016/LeetCode-Practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/Palak2016/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Palak2016/LeetCode-Practice/tree/main/0881-boats-to-save-people/) | Medium |
 | [0994-rotting-oranges](https://github.com/Palak2016/LeetCode-Practice/tree/main/0994-rotting-oranges/) | Medium |
@@ -91,6 +92,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/Palak2016/LeetCode-Practice/tree/main/0238-product-of-array-except-self/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
