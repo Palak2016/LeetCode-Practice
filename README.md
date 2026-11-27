@@ -22,6 +22,7 @@
 | [0217-contains-duplicate](https://github.com/Palak2016/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Palak2016/LeetCode-Practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/Palak2016/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
+| [0739-daily-temperatures](https://github.com/Palak2016/LeetCode-Practice/tree/main/0739-daily-temperatures/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Palak2016/LeetCode-Practice/tree/main/0881-boats-to-save-people/) | Medium |
 | [0994-rotting-oranges](https://github.com/Palak2016/LeetCode-Practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1037-valid-boomerang](https://github.com/Palak2016/LeetCode-Practice/tree/main/1037-valid-boomerang/) | Easy |
@@ -127,6 +128,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Palak2016/LeetCode-Practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/Palak2016/LeetCode-Practice/tree/main/0155-min-stack/) | Medium |
+| [0739-daily-temperatures](https://github.com/Palak2016/LeetCode-Practice/tree/main/0739-daily-temperatures/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -140,6 +142,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0739-daily-temperatures](https://github.com/Palak2016/LeetCode-Practice/tree/main/0739-daily-temperatures/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
