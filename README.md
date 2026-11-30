@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/Palak2016/LeetCode-Practice/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/Palak2016/LeetCode-Practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Palak2016/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0015-3sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
@@ -45,6 +46,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Palak2016/LeetCode-Practice/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0011-container-with-most-water](https://github.com/Palak2016/LeetCode-Practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0015-3sum/) | Medium |
 | [0189-rotate-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/Palak2016/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
@@ -76,6 +78,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Palak2016/LeetCode-Practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/Palak2016/LeetCode-Practice/tree/main/0055-jump-game/) | Medium |
 | [0134-gas-station](https://github.com/Palak2016/LeetCode-Practice/tree/main/0134-gas-station/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Palak2016/LeetCode-Practice/tree/main/0881-boats-to-save-people/) | Medium |
