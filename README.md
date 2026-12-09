@@ -46,6 +46,7 @@
 | [0042-trapping-rain-water](https://github.com/Palak2016/LeetCode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Palak2016/LeetCode-Practice/tree/main/0055-jump-game/) | Medium |
+| [0070-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Palak2016/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Two Pointers
@@ -63,6 +64,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Palak2016/LeetCode-Practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0189-rotate-array/) | Medium |
 | [0415-add-strings](https://github.com/Palak2016/LeetCode-Practice/tree/main/0415-add-strings/) | Easy |
@@ -190,4 +192,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Palak2016/LeetCode-Practice/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
