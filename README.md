@@ -20,6 +20,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Palak2016/LeetCode-Practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0189-rotate-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0189-rotate-array/) | Medium |
+| [0198-house-robber](https://github.com/Palak2016/LeetCode-Practice/tree/main/0198-house-robber/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/Palak2016/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Palak2016/LeetCode-Practice/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -49,6 +50,7 @@
 | [0070-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Palak2016/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0198-house-robber](https://github.com/Palak2016/LeetCode-Practice/tree/main/0198-house-robber/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
