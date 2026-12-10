@@ -58,6 +58,7 @@
 | [0198-house-robber](https://github.com/Palak2016/LeetCode-Practice/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Palak2016/LeetCode-Practice/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/Palak2016/LeetCode-Practice/tree/main/0322-coin-change/) | Medium |
+| [1143-longest-common-subsequence](https://github.com/Palak2016/LeetCode-Practice/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -139,6 +140,7 @@
 | [0344-reverse-string](https://github.com/Palak2016/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
 | [0415-add-strings](https://github.com/Palak2016/LeetCode-Practice/tree/main/0415-add-strings/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/Palak2016/LeetCode-Practice/tree/main/0981-time-based-key-value-store/) | Medium |
+| [1143-longest-common-subsequence](https://github.com/Palak2016/LeetCode-Practice/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -225,4 +227,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/Palak2016/LeetCode-Practice/tree/main/0062-unique-paths/) | Medium |
+## Longest Common Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1143-longest-common-subsequence](https://github.com/Palak2016/LeetCode-Practice/tree/main/1143-longest-common-subsequence/) | Medium |
 <!---LeetCode Topics End-->
