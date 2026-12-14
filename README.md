@@ -12,6 +12,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Palak2016/LeetCode-Practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0039-combination-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Palak2016/LeetCode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
+| [0046-permutations](https://github.com/Palak2016/LeetCode-Practice/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/Palak2016/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Palak2016/LeetCode-Practice/tree/main/0055-jump-game/) | Medium |
@@ -260,5 +261,6 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Palak2016/LeetCode-Practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0039-combination-sum/) | Medium |
+| [0046-permutations](https://github.com/Palak2016/LeetCode-Practice/tree/main/0046-permutations/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/Palak2016/LeetCode-Practice/tree/main/0131-palindrome-partitioning/) | Medium |
 <!---LeetCode Topics End-->
