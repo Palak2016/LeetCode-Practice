@@ -77,6 +77,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0050-powx-n](https://github.com/Palak2016/LeetCode-Practice/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/Palak2016/LeetCode-Practice/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Palak2016/LeetCode-Practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -241,4 +242,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Palak2016/LeetCode-Practice/tree/main/0139-word-break/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/Palak2016/LeetCode-Practice/tree/main/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
