@@ -17,6 +17,7 @@
 | [0053-maximum-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Palak2016/LeetCode-Practice/tree/main/0055-jump-game/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0064-minimum-path-sum/) | Medium |
+| [0078-subsets](https://github.com/Palak2016/LeetCode-Practice/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Palak2016/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0134-gas-station](https://github.com/Palak2016/LeetCode-Practice/tree/main/0134-gas-station/) | Medium |
@@ -262,5 +263,10 @@
 | [0022-generate-parentheses](https://github.com/Palak2016/LeetCode-Practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/Palak2016/LeetCode-Practice/tree/main/0046-permutations/) | Medium |
+| [0078-subsets](https://github.com/Palak2016/LeetCode-Practice/tree/main/0078-subsets/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/Palak2016/LeetCode-Practice/tree/main/0131-palindrome-partitioning/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/Palak2016/LeetCode-Practice/tree/main/0078-subsets/) | Medium |
 <!---LeetCode Topics End-->
