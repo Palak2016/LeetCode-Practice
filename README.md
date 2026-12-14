@@ -59,6 +59,7 @@
 | [0064-minimum-path-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Palak2016/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0131-palindrome-partitioning](https://github.com/Palak2016/LeetCode-Practice/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/Palak2016/LeetCode-Practice/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Palak2016/LeetCode-Practice/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/Palak2016/LeetCode-Practice/tree/main/0198-house-robber/) | Medium |
@@ -145,6 +146,7 @@
 | [0022-generate-parentheses](https://github.com/Palak2016/LeetCode-Practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0049-group-anagrams](https://github.com/Palak2016/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/Palak2016/LeetCode-Practice/tree/main/0125-valid-palindrome/) | Easy |
+| [0131-palindrome-partitioning](https://github.com/Palak2016/LeetCode-Practice/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/Palak2016/LeetCode-Practice/tree/main/0139-word-break/) | Medium |
 | [0242-valid-anagram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Palak2016/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
@@ -258,4 +260,5 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Palak2016/LeetCode-Practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0039-combination-sum/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/Palak2016/LeetCode-Practice/tree/main/0131-palindrome-partitioning/) | Medium |
 <!---LeetCode Topics End-->
