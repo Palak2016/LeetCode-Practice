@@ -1,13 +1,14 @@
 class Solution {
     public int rob(int[] nums) {
         int n=nums.length;
-        int first=0;
-        int second=0;
-        for(int num:nums){
-            int curr= Math.max(first+num, second);
-            first=second;
-            second=curr;
+        int prev1=0;
+        int prev2=0;
+        for(int i=0;i<n;i++){
+            int curr= Math.max(prev1+nums[i] , prev2);
+            prev1=prev2;
+            prev2=curr;
+        
         }
-        return second;
+        return prev2;
     }
 }
