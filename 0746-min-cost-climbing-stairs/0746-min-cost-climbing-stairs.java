@@ -1,13 +1,13 @@
 class Solution {
+    public int minCost(int[] cost, int idx, int[] dp) {
+        if(idx==0 || idx==1) return cost[idx];
+        if(dp[idx]!=-1) return dp[idx];
+        return dp[idx]=cost[idx]+Math.min(minCost(cost,idx-1,dp), minCost(cost, idx-2,dp));
+    }
     public int minCostClimbingStairs(int[] cost) {
         int n=cost.length;
-        int prev1=0;
-        int prev2=0;
-        for(int i=2;i<=n;i++){
-            int curr= Math.min(prev1+cost[i-2], prev2+cost[i-1]);
-            prev1=prev2;
-            prev2=curr;
-        }
-        return prev2;
+        int[] dp=new int[n];
+        Arrays.fill(dp,-1);
+        return Math.min(minCost(cost,n-1, dp), minCost(cost,n-2,dp));
     }
 }
