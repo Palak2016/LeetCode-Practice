@@ -75,6 +75,7 @@
 | [0322-coin-change](https://github.com/Palak2016/LeetCode-Practice/tree/main/0322-coin-change/) | Medium |
 | [0509-fibonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Palak2016/LeetCode-Practice/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -99,6 +100,7 @@
 | [0415-add-strings](https://github.com/Palak2016/LeetCode-Practice/tree/main/0415-add-strings/) | Easy |
 | [0509-fibonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/0509-fibonacci-number/) | Easy |
 | [1037-valid-boomerang](https://github.com/Palak2016/LeetCode-Practice/tree/main/1037-valid-boomerang/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -242,6 +244,7 @@
 | [0070-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0139-word-break](https://github.com/Palak2016/LeetCode-Practice/tree/main/0139-word-break/) | Medium |
 | [0509-fibonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/0509-fibonacci-number/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
