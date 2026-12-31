@@ -37,6 +37,7 @@
 | [0322-coin-change](https://github.com/Palak2016/LeetCode-Practice/tree/main/0322-coin-change/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Palak2016/LeetCode-Practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0739-daily-temperatures](https://github.com/Palak2016/LeetCode-Practice/tree/main/0739-daily-temperatures/) | Medium |
+| [0740-delete-and-earn](https://github.com/Palak2016/LeetCode-Practice/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Palak2016/LeetCode-Practice/tree/main/0881-boats-to-save-people/) | Medium |
 | [0994-rotting-oranges](https://github.com/Palak2016/LeetCode-Practice/tree/main/0994-rotting-oranges/) | Medium |
@@ -52,6 +53,7 @@
 | [0217-contains-duplicate](https://github.com/Palak2016/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Palak2016/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Palak2016/LeetCode-Practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0740-delete-and-earn](https://github.com/Palak2016/LeetCode-Practice/tree/main/0740-delete-and-earn/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/Palak2016/LeetCode-Practice/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -74,6 +76,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/Palak2016/LeetCode-Practice/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/Palak2016/LeetCode-Practice/tree/main/0322-coin-change/) | Medium |
 | [0509-fibonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/0509-fibonacci-number/) | Easy |
+| [0740-delete-and-earn](https://github.com/Palak2016/LeetCode-Practice/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Palak2016/LeetCode-Practice/tree/main/1143-longest-common-subsequence/) | Medium |
