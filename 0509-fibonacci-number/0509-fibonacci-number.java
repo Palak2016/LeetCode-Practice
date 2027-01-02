@@ -1,15 +1,13 @@
 class Solution {
-    static int[] dp;
-    public int fibo(int n){
-        if(n<=1) return n;
-        if(dp[n]!=0) return dp[n];
-        int ans= fibo(n-1) +fibo(n-2);
-        dp[n]=ans;
-        return ans;
-    }
     public int fib(int n) {
-        dp=new int[n+1];
-        return fibo(n);
-        
+        if(n==0) return 0;
+        int prev1=0;
+        int prev2=1;
+        for(int i=2;i<=n;i++){
+            int curr= prev1+prev2;
+            prev1=prev2;
+            prev2=curr;
+        }
+        return prev2;
     }
 }
