@@ -42,6 +42,7 @@
 | [0881-boats-to-save-people](https://github.com/Palak2016/LeetCode-Practice/tree/main/0881-boats-to-save-people/) | Medium |
 | [0994-rotting-oranges](https://github.com/Palak2016/LeetCode-Practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1037-valid-boomerang](https://github.com/Palak2016/LeetCode-Practice/tree/main/1037-valid-boomerang/) | Easy |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Palak2016/LeetCode-Practice/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -80,6 +81,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Palak2016/LeetCode-Practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Palak2016/LeetCode-Practice/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Palak2016/LeetCode-Practice/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Palak2016/LeetCode-Practice/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +238,7 @@
 | [0064-minimum-path-sum](https://github.com/Palak2016/LeetCode-Practice/tree/main/0064-minimum-path-sum/) | Medium |
 | [0079-word-search](https://github.com/Palak2016/LeetCode-Practice/tree/main/0079-word-search/) | Medium |
 | [0994-rotting-oranges](https://github.com/Palak2016/LeetCode-Practice/tree/main/0994-rotting-oranges/) | Medium |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Palak2016/LeetCode-Practice/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
